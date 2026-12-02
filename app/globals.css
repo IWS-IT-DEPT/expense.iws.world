@@ -54,6 +54,17 @@ optgroup {
   color: var(--foreground);
 }
 
+/* iOS Safari zooms the page when a form field under 16px is focused, and stays
+   zoomed afterwards (text runs off the screen). Keep fields at 16px on phones.
+   Unlayered on purpose so it beats Tailwind's `text-sm` utilities. */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
 /* Installed app: our own pull-to-refresh replaces the browser's (see pull-to-refresh.tsx). */
 @media (display-mode: standalone) {
   html,

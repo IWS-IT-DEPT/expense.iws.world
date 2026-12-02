@@ -59,7 +59,7 @@ export function OutOfPocketForm(props: {
         const up = await uploadStagedReceipts("item", r.id, staged);
         if (!up.ok) return { ...r, uploadError: up.error } as FormState;
       }
-      router.push(`/expenses/${r.id}`);
+      router.push("/expenses"); // back out to My Expenses
       return r;
     },
     {},

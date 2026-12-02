@@ -74,7 +74,7 @@ export function CardExpenseForm(props: CardExpenseFormProps) {
         const up = await uploadStagedReceipts("pending", r.id, staged);
         if (!up.ok) return { ...r, uploadError: up.error } as FormState;
       }
-      router.push(`/expenses/${r.id}`);
+      router.push("/expenses"); // back out to My Expenses
       props.onDone?.();
       return r;
     },
