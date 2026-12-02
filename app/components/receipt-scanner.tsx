@@ -323,7 +323,7 @@ export function ReceiptScanner({
             accept="image/*,application/pdf"
             multiple
             onChange={(e) => onFiles(e.target.files)}
-            className="block w-full text-sm"
+            className="block w-full text-sm file:mr-3 file:min-h-11 file:cursor-pointer file:rounded-lg file:border-0 file:bg-black file:px-5 file:text-sm file:font-semibold file:text-white dark:file:bg-white dark:file:text-black"
           />
           <div className="flex items-center gap-2">
             {cameraSupported && (
